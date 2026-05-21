@@ -32,7 +32,7 @@ print(f"Learning Tools: " + ", ".join(tools_learning))
 
 print(f"Learning Tools: {'- '.join(tools_learning)}")
 
-print(f"Learning Plan:")  
+print(f"Learning Plan:")
 for month, plan in learning_plan.items():
     print(f"{month} : {plan}")
 
