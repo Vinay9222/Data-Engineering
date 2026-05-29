@@ -1,0 +1,54 @@
+1) What is the difference between a list and a tuple?
+-> list is mutable and tuple is immutable we can not  change and replace, update 
+
+2) How does list slicing work? Give an example with step.
+-> example[start:stop:steps] like this way 
+
+3) What is a list comprehension and when would you use it over a for loop?
+-> 
+# it is used for the simplicity and clearity 
+e.g.
+    square[]
+    for i in range(10)
+        square.append(i*i)
+
+    square = [x*x for x in range(10)] 
+
+4) How would you sort a list of dicts by a specific key?
+-> 
+    list_emp = [
+        {"Employee":"Vinay","Age":23,"City":"Kolhapur"},
+        {"Employee":"Vishal","Age":24,"City":"Latur"},
+        {"Employee":"Abhi","Age":25,"City":"Solapur"},
+        {"Employee":"Shubham","Age":25,"City":"Pimpri"},
+    ]
+    new_list = print(sorted(list_emp, key=lambda x:x["Employee"],reverse=True))
+
+5) What is the difference between shallow copy and deep copy for lists?
+->  
+# shallow copy : copies all the outer list but the nested object still refers to the original object
+# Deep Copy : create fully independent copy of the all object
+import copy
+list_A = [[1,2],[3,4]]
+list_B = list_A.copy()
+print(list_B[0][0])
+
+list_C = copy.deepcopy(list_A)
+print(list_C[0][1])
+
+6) How do you unpack a tuple and what is * (star) unpacking?
+->
+# Basic Unpacking : assigns all the elements to a variable
+x,y,z=[1,3,4]
+# Star Unpacking : assigns a specific variables into the list
+first,*new,last=[1,23,4,5,6,6]
+
+7) What is the time complexity of common list operations?
+-> time complexity .append() is O(1) and insert(0,0) is O(n)
+
+8) What is the difference between dict.get() and dict[key]?
+-> Bracket access raises a KeyError if key is missing. .get() returns None (or a default you specify). Use .get() in data pipelines where missing keys are expected.
+
+9) What is the difference between *args and **kwargs?
+-> *args : collects extra positional arguments into a tuple
+   **kwargs : collects extra keywords arguments into a dict
